@@ -1,8 +1,10 @@
-import { client } from '~/client'
 import ReactDOMServer from 'react-dom/server'
-import { TuyauProvider } from '@adonisjs/inertia/react'
+
 import { resolvePageComponent } from '@adonisjs/inertia/helpers'
+import { TuyauProvider } from '@adonisjs/inertia/react'
 import { createInertiaApp, type ResolvedComponent } from '@inertiajs/react'
+
+import { client } from '@/client'
 
 export default function render(page: any) {
   return createInertiaApp({

@@ -8,8 +8,8 @@ export default class NewAccountController {
   }
 
   async store({ request, response, auth }: HttpContext) {
-    const { fullName, email, password } = await request.validateUsing(signupValidator)
-    const user = await User.create({ fullName, email, password })
+    const { name, email, password } = await request.validateUsing(signupValidator)
+    const user = await User.create({ name, email, password })
 
     await auth.use('web').login(user)
     response.redirect().toRoute('dashboard')

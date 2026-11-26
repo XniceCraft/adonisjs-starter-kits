@@ -201,8 +201,8 @@ Wrap the page in `Page` and use the app layout. Pass `hideTitle` when the page s
 
 ```tsx
 // inertia/pages/reports.tsx
-import Page from '~/components/page'
-import AppLayout from '~/layouts/app'
+import Page from '@/components/page'
+import AppLayout from '@/layouts/app'
 
 export default function Reports() {
   return (
@@ -249,9 +249,9 @@ Each page nests the settings layout inside the app layout, so the sidebar persis
 ```tsx
 // inertia/pages/settings/profile.tsx
 import { Head } from '@inertiajs/react'
-import Section from '~/components/section'
-import AppLayout from '~/layouts/app'
-import SettingsLayout from '~/layouts/settings'
+import Section from '@/components/section'
+import AppLayout from '@/layouts/app'
+import SettingsLayout from '@/layouts/settings'
 
 export default function Profile() {
   return (
